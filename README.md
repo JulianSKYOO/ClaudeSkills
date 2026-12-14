@@ -1,2 +1,2 @@
 # ClaudeSkills
-Prompt Engineering Skills for Claude
+Multi Agent Research Skills for Claude
